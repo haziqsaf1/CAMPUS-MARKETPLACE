@@ -37,4 +37,4 @@ A centralized web-based marketplace built with **Laravel 12** and **Livewire** d
 1. **Clone the repository**
    ```bash
    git clone [https://github.com/haziqsaf1/CAMPUS-MARKETPLACE.git](https://github.com/haziqsaf1/CAMPUS-MARKETPLACE.git)
-   cd campus-marketplace
+   cd CAMPUS-MARKETPLACE
